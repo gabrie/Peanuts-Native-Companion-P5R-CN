@@ -19,6 +19,8 @@
 base64 -d Persona5RoyalDS-1.1.1-official-lite-asia3-cn6.dsmod.zip.b64 > Persona5RoyalDS-1.1.1-official-lite-asia3-cn6.dsmod.zip
 ```
 
+源码：`source/` 目录（模块改动全文件 + 对上游 `d46ce94` 的 patch + 打包脚本，见 `source/README.md`）。
+
 ## License
 
 GPL-3.0. See [LICENSE](LICENSE).
