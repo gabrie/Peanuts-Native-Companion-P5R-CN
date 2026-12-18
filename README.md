@@ -18,3 +18,7 @@
 ```sh
 base64 -d Persona5RoyalDS-1.1.1-official-lite-asia3-cn6.dsmod.zip.b64 > Persona5RoyalDS-1.1.1-official-lite-asia3-cn6.dsmod.zip
 ```
+
+## License
+
+GPL-3.0. See [LICENSE](LICENSE).
