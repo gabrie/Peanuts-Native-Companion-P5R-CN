@@ -19,5 +19,5 @@ cmake -S source/native/modules -B build-native-android -G Ninja \
   -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-24 -DANDROID_STL=c++_static \
   -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF -DEDEN_ACNH_BUILD_DIAGNOSTICS=OFF
 cmake --build build-native-android --parallel 4 --target dsmod-p5r
-# 产物 build-native-android/01005CA01580E000.so
+# 产物 build-native-android/01004B10157F2000.so
 ```
